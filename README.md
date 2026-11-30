@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/sakshiipandey/LeetCode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sakshiipandey/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/sakshiipandey/LeetCode/tree/master/0031-next-permutation) |
+| [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/sakshiipandey/LeetCode/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/sakshiipandey/LeetCode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sakshiipandey/LeetCode/tree/master/0053-maximum-subarray) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/sakshiipandey/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/sakshiipandey/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sakshiipandey/LeetCode/tree/master/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/sakshiipandey/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sakshiipandey/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0187-repeated-dna-sequences](https://github.com/sakshiipandey/LeetCode/tree/master/0187-repeated-dna-sequences) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/sakshiipandey/LeetCode/tree/master/0048-rotate-image) |
 | [1260-shift-2d-grid](https://github.com/sakshiipandey/LeetCode/tree/master/1260-shift-2d-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sakshiipandey/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -685,6 +688,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/sakshiipandey/LeetCode/tree/master/0039-combination-sum) |
 | [0301-remove-invalid-parentheses](https://github.com/sakshiipandey/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 ## Breadth-First Search
@@ -762,4 +766,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/sakshiipandey/LeetCode/tree/master/3934-smallest-unique-subarray) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
