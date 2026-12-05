@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/sakshiipandey/LeetCode/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/sakshiipandey/LeetCode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sakshiipandey/LeetCode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/sakshiipandey/LeetCode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/sakshiipandey/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/sakshiipandey/LeetCode/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/sakshiipandey/LeetCode/tree/master/0066-plus-one) |
@@ -331,12 +332,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/sakshiipandey/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/sakshiipandey/LeetCode/tree/master/0054-spiral-matrix) |
 | [1260-shift-2d-grid](https://github.com/sakshiipandey/LeetCode/tree/master/1260-shift-2d-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sakshiipandey/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sakshiipandey/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sakshiipandey/LeetCode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/sakshiipandey/LeetCode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/sakshiipandey/LeetCode/tree/master/0682-baseball-game) |
 | [1094-car-pooling](https://github.com/sakshiipandey/LeetCode/tree/master/1094-car-pooling) |
