@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/sakshiipandey/LeetCode/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/sakshiipandey/LeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/sakshiipandey/LeetCode/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/sakshiipandey/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/sakshiipandey/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/sakshiipandey/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sakshiipandey/LeetCode/tree/master/0053-maximum-subarray) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sakshiipandey/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sakshiipandey/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/sakshiipandey/LeetCode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/sakshiipandey/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/sakshiipandey/LeetCode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/sakshiipandey/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sakshiipandey/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sakshiipandey/LeetCode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/sakshiipandey/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sakshiipandey/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/sakshiipandey/LeetCode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/sakshiipandey/LeetCode/tree/master/0155-min-stack) |
@@ -479,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/sakshiipandey/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sakshiipandey/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/sakshiipandey/LeetCode/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/sakshiipandey/LeetCode/tree/master/0456-132-pattern) |
@@ -500,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sakshiipandey/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/sakshiipandey/LeetCode/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/sakshiipandey/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/sakshiipandey/LeetCode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/sakshiipandey/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sakshiipandey/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
